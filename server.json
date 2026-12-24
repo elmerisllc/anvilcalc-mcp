@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.anvilcalc/anvilcalc",
+  "title": "AnvilCalc",
+  "description": "Cheapest Minecraft anvil combine order and exact XP cost for Java and Bedrock Edition.",
+  "version": "1.0.1",
+  "websiteUrl": "https://anvilcalc.com/mcp",
+  "icons": [
+    {
+      "src": "https://anvilcalc.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.anvilcalc.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/elmerisllc/anvilcalc-mcp",
+    "source": "github"
+  }
+}
